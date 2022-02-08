@@ -1,6 +1,10 @@
-*This is a beta of the next release. I have been testing it myself for a couple of days, and I'd appreciate more testing before I make it an official release. Thanks for your help.*
+## Summary
+Earlier this year, I introduced a major change in direction, starting with version 4.0. In the past, I added a number of different options to configure the schedule. But as I kept adding more and more options, it started to make the whole thing hard to configure. People were confused. And it was also making it quite fragile - adding a new thing often broke other things. So I decided to stop adding more and more features and started rejecting them, and I planned to come up with a better way.
 
-A revision of the translations is welcome. I made some changes to the config, so I had to edit the translations. It is kind of hard for the languages I do not understand.
+So with the version 4.0, I allowed to modify the schedule by calling a set of services, triggered by an entity update event. And I started creating blueprints to replace the earlier functionality, and to address some of the feature requests you had in the past. Also, it allowed for anyone to contribute and share their blueprint with the others (and we already have first one in the list).
+
+The blueprints already have way more flavours than what the integration allowed before. There are 
+ 
 
 ## Breaking change
 - Removal of the obsolete parameters (see documentation - also shows as errors in the log file after the first start, if you still use them). This is for offset, include/exclude dates, and Public Holidays - that are now replaced by Blueprints.
