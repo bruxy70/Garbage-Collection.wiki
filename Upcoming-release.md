@@ -11,6 +11,7 @@ With all this prep work done, I am excited to finally introduce this release. As
 
 Go and check out the new configuration experience. I hope you'll love it.
 
+
 One of the downsides of moving the config into the GUI workflow was, that it was not so easy to share the configuration. Not anymore. This release supports the `DOWNLOAD DIAGNOSTICS` feature, that was introduced in HA in the February release. And I will ask you to add these diagnostics to all tickets you log from now on. Quite neat.
 
 I think it goes in hand with the overall Home Assistant topic for this year - Streamlining Experiences. It is actually quite funny that we arrived at the same point at the same time. So here is what is coming: 
