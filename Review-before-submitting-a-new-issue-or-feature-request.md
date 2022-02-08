@@ -28,5 +28,4 @@ The other reason is, that the state should not change when you change the langua
 # Please respect the following rules:
 1. Before creating a new issue, search the issues if a similar issue did not exist.
 2. If you are a developer, consider creating a pull request with your suggested change. This is especially the case for translations. There are 2 files for each language - one translates the sensor values, the other the web-based configuration.
-3. Use the provided templates - leave the headers and replace the instructions with your text.
-4. Please use the device `DOWNLOAD DIAGNOSTICS` to include the configuration detail with the ticket. Without this, I will not be able to troubleshoot it. For bugs, please enable debug log level detail for the integration and include the log. It will help a lot to know what is going on. Thanks.
+3. Please use the device `DOWNLOAD DIAGNOSTICS` to include the configuration detail with the ticket. Without this, I will not be able to troubleshoot it. For bugs, please enable debug log level detail for the integration and include the log. It will help a lot to know what is going on. Thanks.
