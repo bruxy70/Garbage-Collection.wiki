@@ -7,7 +7,7 @@
 
    * The integration is a backend component, that updates the device state. This means that all users see the same device state, and the updates happen even if there are no users logged in. In contrast, the way you display the sensor on the screen (Lovelace) depends on the user. For example, each user might have a different language configured, and you might therefore present the state in different formats.
 
-   * **Translations**: The states are in all lowercase letters (and are in English), the English translation typically has the first letter capital. For example, a binary sensor might have the actual state `off` (to be used in automations), if you configured English as your language, on your screen, it will show as `Off` (the English translation). But if you chose Spanish for example, it will show as `Apagado`. This is how it works, please do not ask me to make the state to have first letter capital.
+   * **Translations**: The states are in all lowercase letters (and are in English), the English translation typically has the first letter capital. For example, the entity might have the actual state `today` (to be used in automations), if you configured English as your language, on your screen, it will show as `Today` (the English translation). But if you chose Spanish for example, it will show as `Hoy`. This is how it works, please do not ask me to make the state to have first letter capital.
 
    * The custom cards can do the translations on their own (e.g. the custom:garbage-collection-card). In this case, please open the issue on the website of this custom card.
 
